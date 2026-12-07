@@ -18,7 +18,7 @@ Auto-post Threads mengikut jadual `posts.csv`. GitHub Actions jalan setiap 30 mi
 | type | `video` atau `gambar` |
 | media_urls | URL media (catbox), pisah dengan `;` |
 | caption | teks post utama, tanpa pautan |
-| status | `pending`, `balas` (post terbit, reply belum), `done` atau `error` |
+| status | `pending`, `balas` (post terbit, reply belum), `done`, `error` atau `draf` (belum siap, robot tak akan terbitkan) |
 | permalink | pautan post selepas terbit |
 | error | mesej ralat jika gagal |
 | topic_tag | tag topik (pilihan) |
