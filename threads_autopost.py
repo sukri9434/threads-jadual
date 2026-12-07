@@ -100,6 +100,24 @@ def terbit(teks: str, media: str = "", reply_kepada: str = "") -> str:
     return _post("me/threads_publish", {"creation_id": cid})["id"]
 
 
+def terbit_karusel(teks: str, urls: list[str]) -> str:
+    """Post dengan beberapa gambar/video (karusel 2-20 item). Pulangkan ID media yang diterbitkan."""
+    if not 2 <= len(urls) <= 20:
+        raise RuntimeError(f"karusel perlu 2-20 media, ada {len(urls)}")
+    anak = []
+    for u in urls:
+        if u.lower().split("?")[0].endswith(".mp4"):
+            d = {"media_type": "VIDEO", "video_url": u, "is_carousel_item": "true"}
+        else:
+            d = {"media_type": "IMAGE", "image_url": u, "is_carousel_item": "true"}
+        cid = _post("me/threads", d)["id"]
+        if d["media_type"] == "VIDEO":
+            _tunggu_video(cid)
+        anak.append(cid)
+    induk = _post("me/threads", {"media_type": "CAROUSEL", "children": ",".join(anak), "text": teks})["id"]
+    return _post("me/threads_publish", {"creation_id": induk})["id"]
+
+
 def permalink(media_id: str) -> str:
     try:
         return _get(media_id, "permalink").get("permalink", "")
@@ -166,8 +184,11 @@ def jalankan() -> int:
         status = b.get("status")
         try:
             if status == "pending" and sudah_tiba(b.get("scheduled_at", ""), sekarang):
-                media = (b.get("media_urls") or "").split(";")[0].strip()
-                pid = terbit(b["caption"], media)
+                urls = [u.strip() for u in (b.get("media_urls") or "").split(";") if u.strip()]
+                if len(urls) > 1:
+                    pid = terbit_karusel(b["caption"], urls)
+                else:
+                    pid = terbit(b["caption"], urls[0] if urls else "")
                 b["post_id"], b["permalink"] = pid, permalink(pid)
                 diterbitkan += 1
                 b["status"] = "balas" if (b.get("reply_text") or "").strip() else "done"

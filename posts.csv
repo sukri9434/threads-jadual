@@ -57,19 +57,47 @@ Aku rasa warna neutral jarang salah. Korang team warna apa? 🤎",pending,,,warn
 kt-10,threads,2026-12-14T12:30+08:00,teks,,"Sudut rumah yang paling cepat berserabut, korang yang mana? Dapur, bilik tidur, atau almari baju? 😂
 
 Bagitahu aku, nanti aku kongsi cara aku kemaskan yang mudah 🏠",pending,,,sudut-rumah,,,,
-kt-p1,threads,2026-12-09T20:30+08:00,gambar,,[ISI SENDIRI: 2-3 ayat pengalaman SEBENAR kau dengan produk ni. Apa yang kau suka dan apa yang kurang. Jangan buat dakwaan perubatan atau hasil yang tak pasti.],draf,,,produk-kulit,"[ISI SENDIRI: satu baris pengenalan, nama produk, harga RM___]
+kt-p1,threads,2026-12-09T20:30+08:00,gambar,,Baru i tahu kenapa ramai perempuan [ISI: situasi] wajib ada [ISI: jenis produk kecantikan] ni. Sumpah [ISI: kesan yang kau rasa] 😭,draf,,,produk-kecantikan,"Girls! [ISI: 1 ayat kenapa produk ni menarik atau boleh dapat online]. [ISI: 2-3 ayat pengalaman SEBENAR kau: apa yang kau perasan, tahan lama atau mudah guna, dan satu kekurangan jika ada].
 
-Pautan affiliate: aku mungkin dapat komisen kalau korang beli melalui link ni.
-[LINK SHOPEE AFFILIATE]",,"Prompt gambar ChatGPT: Gambar produk kecantikan atas meja solek, cahaya semula jadi, gaya foto santai, tiada logo atau teks. Lepas siap, letak fail dalam folder media/ dan isi media_urls dengan URL raw GitHub. Tukar status kepada pending bila semua [ISI SENDIRI] dah diganti.",
-kt-p2,threads,2026-12-11T20:30+08:00,gambar,,[ISI SENDIRI: 2-3 ayat pengalaman SEBENAR kau dengan produk ni. Apa yang kau suka dan apa yang kurang. Jangan buat dakwaan perubatan atau hasil yang tak pasti.],draf,,,produk-muslimah,"[ISI SENDIRI: satu baris pengenalan, nama produk, harga RM___]
+([ISI: nama produk A])
+[ISI: 1 ayat ciri, contoh bau, saiz atau bahan]
+[LINK SHOPEE A]
 
-Pautan affiliate: aku mungkin dapat komisen kalau korang beli melalui link ni.
-[LINK SHOPEE AFFILIATE]",,"Prompt gambar ChatGPT: Gambar flat lay tudung dan aksesori muslimah warna neutral, cahaya lembut, tiada logo atau teks. Lepas siap, letak fail dalam folder media/ dan isi media_urls dengan URL raw GitHub. Tukar status kepada pending bila semua [ISI SENDIRI] dah diganti.",
-kt-p3,threads,2026-12-13T20:30+08:00,gambar,,[ISI SENDIRI: 2-3 ayat pengalaman SEBENAR kau dengan produk ni. Apa yang kau suka dan apa yang kurang. Jangan buat dakwaan perubatan atau hasil yang tak pasti.],draf,,,produk-rumah,"[ISI SENDIRI: satu baris pengenalan, nama produk, harga RM___]
+([ISI: nama produk B])
+[ISI: 1 ayat beza dengan A dan siapa yang sesuai]
+[LINK SHOPEE B]
 
-Pautan affiliate: aku mungkin dapat komisen kalau korang beli melalui link ni.
-[LINK SHOPEE AFFILIATE]",,"Prompt gambar ChatGPT: Gambar sudut dapur atau rak penyimpanan yang kemas, cahaya pagi semula jadi, gaya foto santai, tiada logo atau teks. Lepas siap, letak fail dalam folder media/ dan isi media_urls dengan URL raw GitHub. Tukar status kepada pending bila semua [ISI SENDIRI] dah diganti.",
-kt-p4,threads,2026-12-14T20:30+08:00,gambar,,[ISI SENDIRI: 2-3 ayat pengalaman SEBENAR kau dengan produk ni. Apa yang kau suka dan apa yang kurang. Jangan buat dakwaan perubatan atau hasil yang tak pasti.],draf,,,produk-muslimah,"[ISI SENDIRI: satu baris pengenalan, nama produk, harga RM___]
+Pautan affiliate: aku mungkin dapat komisen kalau korang beli melalui link ni.",,"Gambar 1 (POV): tangan wanita memegang produk kecantikan di depan cermin bilik, gaya POV, cahaya semula jadi. Gambar 2 (kreatif): produk dalam susunan kreatif atas dulang dengan bunga dan tekstur kain lembut, cahaya hangat. Dijana ChatGPT. Muat naik foto produk sebenar dari listing Shopee sebagai rujukan supaya produk dalam gambar sama dengan yang dijual (warna, bentuk, pembungkusan), tiada logo atau teks tambahan. Letak 2 fail dalam folder media/, isi media_urls dengan dua URL raw GitHub dipisah ';'. Tukar status kepada pending bila semua [ISI] dah diganti.",
+kt-p2,threads,2026-12-11T20:30+08:00,gambar,,Baru i tahu kenapa ramai perempuan [ISI: situasi] wajib ada [ISI: jenis pakaian atau tudung] ni. Sumpah [ISI: kesan yang kau rasa] 😭,draf,,,produk-fesyen,"Girls! [ISI: 1 ayat kenapa produk ni menarik atau boleh dapat online]. [ISI: 2-3 ayat pengalaman SEBENAR kau: apa yang kau perasan, tahan lama atau mudah guna, dan satu kekurangan jika ada].
 
-Pautan affiliate: aku mungkin dapat komisen kalau korang beli melalui link ni.
-[LINK SHOPEE AFFILIATE]",,"Prompt gambar ChatGPT: Gambar telekung dilipat kemas atas sejadah, latar ringkas, cahaya lembut, tiada logo atau teks. Lepas siap, letak fail dalam folder media/ dan isi media_urls dengan URL raw GitHub. Tukar status kepada pending bila semua [ISI SENDIRI] dah diganti.",
+([ISI: nama produk A])
+[ISI: 1 ayat ciri, contoh bau, saiz atau bahan]
+[LINK SHOPEE A]
+
+([ISI: nama produk B])
+[ISI: 1 ayat beza dengan A dan siapa yang sesuai]
+[LINK SHOPEE B]
+
+Pautan affiliate: aku mungkin dapat komisen kalau korang beli melalui link ni.",,"Gambar 1 (POV): POV wanita bertudung memegang pakaian atau tudung di depan almari, cahaya pagi. Gambar 2 (kreatif): pakaian atau tudung dilipat dan disusun kreatif dengan aksesori, latar neutral. Dijana ChatGPT. Muat naik foto produk sebenar dari listing Shopee sebagai rujukan supaya produk dalam gambar sama dengan yang dijual (warna, bentuk, pembungkusan), tiada logo atau teks tambahan. Letak 2 fail dalam folder media/, isi media_urls dengan dua URL raw GitHub dipisah ';'. Tukar status kepada pending bila semua [ISI] dah diganti.",
+kt-p3,threads,2026-12-13T20:30+08:00,gambar,,Baru i tahu kenapa ramai perempuan [ISI: situasi] wajib ada [ISI: jenis barang rumah] ni. Sumpah [ISI: kesan yang kau rasa] 😭,draf,,,produk-rumah,"Girls! [ISI: 1 ayat kenapa produk ni menarik atau boleh dapat online]. [ISI: 2-3 ayat pengalaman SEBENAR kau: apa yang kau perasan, tahan lama atau mudah guna, dan satu kekurangan jika ada].
+
+([ISI: nama produk A])
+[ISI: 1 ayat ciri, contoh bau, saiz atau bahan]
+[LINK SHOPEE A]
+
+([ISI: nama produk B])
+[ISI: 1 ayat beza dengan A dan siapa yang sesuai]
+[LINK SHOPEE B]
+
+Pautan affiliate: aku mungkin dapat komisen kalau korang beli melalui link ni.",,"Gambar 1 (POV): POV tangan menggunakan barang rumah di dapur atau bilik, cahaya pagi. Gambar 2 (kreatif): barang rumah dalam susunan kreatif di rak kemas, cahaya hangat. Dijana ChatGPT. Muat naik foto produk sebenar dari listing Shopee sebagai rujukan supaya produk dalam gambar sama dengan yang dijual (warna, bentuk, pembungkusan), tiada logo atau teks tambahan. Letak 2 fail dalam folder media/, isi media_urls dengan dua URL raw GitHub dipisah ';'. Tukar status kepada pending bila semua [ISI] dah diganti.",
+kt-p4,threads,2026-12-14T20:30+08:00,gambar,,Baru i tahu kenapa ramai perempuan [ISI: situasi] wajib ada [ISI: jenis telekung atau aksesori] ni. Sumpah [ISI: kesan yang kau rasa] 😭,draf,,,produk-fesyen,"Girls! [ISI: 1 ayat kenapa produk ni menarik atau boleh dapat online]. [ISI: 2-3 ayat pengalaman SEBENAR kau: apa yang kau perasan, tahan lama atau mudah guna, dan satu kekurangan jika ada].
+
+([ISI: nama produk A])
+[ISI: 1 ayat ciri, contoh bau, saiz atau bahan]
+[LINK SHOPEE A]
+
+([ISI: nama produk B])
+[ISI: 1 ayat beza dengan A dan siapa yang sesuai]
+[LINK SHOPEE B]
+
+Pautan affiliate: aku mungkin dapat komisen kalau korang beli melalui link ni.",,"Gambar 1 (POV): POV tangan memegang telekung atau barang solat yang dilipat kemas, cahaya lembut. Gambar 2 (kreatif): telekung dan sejadah disusun kreatif dengan bunga kering, latar neutral. Dijana ChatGPT. Muat naik foto produk sebenar dari listing Shopee sebagai rujukan supaya produk dalam gambar sama dengan yang dijual (warna, bentuk, pembungkusan), tiada logo atau teks tambahan. Letak 2 fail dalam folder media/, isi media_urls dengan dua URL raw GitHub dipisah ';'. Tukar status kepada pending bila semua [ISI] dah diganti.",

@@ -43,3 +43,11 @@ THREADS_ACCESS_TOKEN=... python threads_autopost.py
 ```
 
 Repo ini persendirian (private).
+
+## Format post produk (gaya "Shima")
+
+- **Post utama** tanpa link: 2 baris hook penasaran ("Baru i tahu kenapa ramai perempuan ... wajib ... Sumpah ... 😭") dan 2 gambar (POV dan gambar kreatif produk). Letak 2 URL dalam `media_urls` dipisah `;` dan skrip hantar sebagai karusel.
+- **Reply sendiri** (`reply_text`): pengalaman sebenar, kemudian 2 pilihan produk, setiap satu dengan satu ayat dan link Shopee, dan baris pendedahan affiliate.
+- Gambar dijana ChatGPT mesti guna foto produk sebenar sebagai rujukan supaya produk tak nampak lain daripada yang dijual.
+- Baris yang belum siap kekal `status=draf`. Tukar kepada `pending` hanya selepas semua `[ISI]` diganti.
+- Jawab soalan pembaca (contohnya harga atau yang mana lebih wangi) dalam komen untuk naikkan engagement.
