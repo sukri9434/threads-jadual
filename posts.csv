@@ -38,7 +38,7 @@ kt-03,threads,2026-12-09T12:30+08:00,teks,,"Tudung bawal vs tudung sarung untuk 
 Aku nak tahu sebab-sebab korang 👇",done,https://www.threads.com/@ara_the_cute/post/Dgt4q-iFQHz,,tudung-kerja,,,,18001190678834101
 kt-04,threads,2026-12-10T12:30+08:00,teks,,"Tip santai: kalau kulit rasa ketat dan kering lepas basuh muka, cuba basuh pagi dan malam je. Tak perlu lebih dua kali sehari.
 
-Kulit setiap orang lain-lain ya. Kalau ada masalah kulit yang serius, jumpa doktor kulit.",pending,,,tip-basuh-muka,,,,
+Kulit setiap orang lain-lain ya. Kalau ada masalah kulit yang serius, jumpa doktor kulit.",error,,The requested resource does not exist | code=24 | error_subcode=4279009 | error_user_msg=The media with id 18133070830922110 cannot be found. | type=OAuthException [POST me/threads_publish],tip-basuh-muka,,,,
 kt-05,threads,2026-12-10T20:30+08:00,teks,,"Barang kecil apa dalam rumah yang korang menyesal tak beli awal-awal?
 
 Bukan semestinya mahal. Kadang-kadang benda kecik je yang buat rumah lebih kemas dan hidup lebih senang. Kongsi kat bawah 👇",pending,,,menyesal-beli-rumah,,,,
