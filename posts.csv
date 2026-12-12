@@ -47,7 +47,7 @@ kt-06,threads,2026-12-11T12:30+08:00,teks,,"Korang simpan telekung travel dalam 
 Senang bila singgah R&R nak solat. Ada tips lain untuk solat masa travel? Share 🤍",error,,The requested resource does not exist | code=24 | error_subcode=4279009 | error_user_msg=The media with id 18133246912922110 cannot be found. | type=OAuthException [POST me/threads_publish],telekung-travel,,,,
 kt-07,threads,2026-12-12T12:30+08:00,teks,,"Makeup untuk ke pejabat, lima minit siap: bedak, kening, lip tint.
 
-Korang tambah apa lagi dalam routine pagi? 💄",pending,,,makeup-pejabat,,,,
+Korang tambah apa lagi dalam routine pagi? 💄",error,,The requested resource does not exist | code=24 | error_subcode=4279009 | error_user_msg=The media with id 18133319059922110 cannot be found. | type=OAuthException [POST me/threads_publish],makeup-pejabat,,,,
 kt-08,threads,2026-12-12T20:30+08:00,teks,,"Sunscreen setiap hari walaupun duduk dalam pejabat. Team ya atau tak?
 
 Bagitahu aku kenapa korang pilih jawapan korang 😄",pending,,,sunscreen-pejabat,,,,
